@@ -1,0 +1,30 @@
+{
+  "name": "magpie-agent-nano-agent",
+  "version": "0.1.0",
+  "description": "Configure nano-agent from Magpie's Agents page",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:mizy/magpie-agent-nano-agent",
+  "keywords": [
+    "magpie-plugin",
+    "magpie",
+    "nano-agent"
+  ],
+  "files": [
+    "agent.js",
+    "README.zh-CN.md",
+    "examples",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "magpie": {
+    "agent": "./agent.js",
+    "summary": {
+      "en": "Connect nano-agent and sync models, context limits and image support.",
+      "zh": "连接 nano-agent，同步模型、上下文长度和图片能力。"
+    },
+    "icon": "https://raw.githubusercontent.com/mizy/magpie-agent-nano-agent/main/icon.svg"
+  }
+}
