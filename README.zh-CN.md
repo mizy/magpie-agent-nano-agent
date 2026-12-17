@@ -3,7 +3,7 @@
 在 Magpie 的 Agents 页面选择 nano-agent 的默认模型。需要已安装支持逐模型协议与 Responses 的 nano-agent。已在 Magpie 0.1.6343 验证。
 
 ```sh
-magpie plugin add github:mizy/magpie-agent-nano-agent
+magpie plugin add npm:magpie-agent-nano-agent
 magpie models nano-agent
 ```
 
